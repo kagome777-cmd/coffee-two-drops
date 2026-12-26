@@ -6,9 +6,12 @@ byte-for-byte identical; only this header comment may change.
 
 The joke: someone left two drops in the pot — not enough for a cup,
 just enough to make the next person do the work. The note calls the
-"refill" what it really is: a farewell. The line is 69 characters,
-inside the 180-character limit, and is written with no trailing
-newline so the file holds exactly one line.
+"refill" what it really is: a farewell. Two drops cannot refill
+anything, so the polite fiction of a refill is the sting — the
+machine is saying goodbye to the coffee, and to the coworker who
+left it. The line is 69 characters, inside the 180-character limit,
+and is written with no trailing newline so the file holds exactly
+one line.
 """
 import os
 
